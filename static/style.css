@@ -1,0 +1,40 @@
+body {
+  background:#020617;
+  color:white;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  height:100vh;
+  font-family:Inter, sans-serif;
+}
+.card {
+  background:#020617;
+  border:1px solid #1e293b;
+  padding:25px;
+  border-radius:14px;
+  width:100%;
+  max-width:360px;
+}
+input, select, button {
+  width:100%;
+  margin-top:10px;
+  padding:12px;
+  border-radius:8px;
+  border:none;
+}
+button {
+  background:#22c55e;
+  font-weight:bold;
+}
+.progress {
+  background:#1e293b;
+  height:8px;
+  margin-top:15px;
+  border-radius:6px;
+}
+#bar {
+  background:#22c55e;
+  height:100%;
+  width:0%;
+  border-radius:6px;
+}

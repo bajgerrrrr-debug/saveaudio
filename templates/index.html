@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SaveAudio</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<div class="card">
+  <h1>🔥 SaveAudio</h1>
+  <input id="url" placeholder="Vlož URL videa">
+  <select id="format">
+    <option value="audio">MP3 (Audio)</option>
+    <option value="video">MP4 (Video)</option>
+  </select>
+  <button onclick="start()">Stáhnout</button>
+
+  <div class="progress">
+    <div id="bar"></div>
+  </div>
+</div>
+
+<script src="/static/app.js"></script>
+</body>
+</html>
